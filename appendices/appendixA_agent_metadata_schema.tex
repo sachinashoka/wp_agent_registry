@@ -1,0 +1,23 @@
+\section{Agent Metadata Schema}
+
+A representative agent registration schema may include:
+
+\begin{verbatim}
+agent_id: validator_agent
+version: 1.0.0
+owner: platform_team
+status: active
+capabilities:
+  - validation
+  - anomaly_detection
+endpoint: https://runtime.example/validator
+auth_type: iam
+input_schema: claim_payload_v1
+output_schema: validation_result_v1
+trust_score: 0.93
+approved_for_domains:
+  - insurance
+  - healthcare
+\end{verbatim}
+
+This schema can be extended to include environment metadata, deployment topology, runtime protocol, and observability hooks.

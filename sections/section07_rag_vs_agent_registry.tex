@@ -1,0 +1,11 @@
+\section{\rag{} vs. Agent Registry}
+
+A recurring misconception in enterprise AI architecture is that \rag{} can substitute for governed agent discovery. The two mechanisms solve different problems.
+
+\rag{} addresses knowledge grounding. It retrieves relevant context, documents, or evidence that can support reasoning or response generation.
+
+The \agentregistry{} addresses capability grounding. It determines which governed executable component should perform a given task.
+
+In practice, these mechanisms are complementary. A coordinator may use the registry to select a retriever or validator agent, and that selected agent may internally use \rag{} to obtain policy evidence, historical records, or business rules.
+
+\input{tables/rag_vs_registry_table}

@@ -1,0 +1,107 @@
+% main.tex -- White paper driver (multi-file project)
+
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\definecolor{infosysblue}{HTML}{007CC3}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\hypersetup{
+  pdftitle={Agent Registry: A Control Plane for Secure, Scalable, and Governed Multi-Agent Systems in Enterprise AI},
+  pdfauthor={Sachin Mallade},
+  colorlinks=true,
+  linkcolor=infosysblue,
+  urlcolor=infosysblue,
+  citecolor=infosysblue,
+  pdfencoding=auto
+}
+\usepackage{tocloft}
+\usepackage{setspace}
+\onehalfspacing
+\usepackage{titlesec}
+\titleformat{\section}{\Large\bfseries}{\thesection\ ---\ }{0em}{}
+\titleformat{\subsection}{\large\bfseries}{\thesubsection\ }{0em}{}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\usetikzlibrary{arrows.meta, positioning, shapes.geometric, fit, calc}
+\pgfplotsset{compat=1.18}
+
+% Header/footer
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[L]{\small Agent Registry White Paper}
+\fancyfoot[C]{\small \thepage}
+\fancyfoot[R]{\small \textcopyright\ 2026 Sachin Mallade}
+\renewcommand{\headrulewidth}{0pt}
+
+% Inputs
+\input{macros/commands}
+\input{macros/acronyms}
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    {\Huge\bfseries Agent Registry: A Control Plane for Secure, Scalable, and Governed Multi-Agent Systems in Enterprise AI\par}
+    \vspace{1.0cm}
+    {\Large Sachin Mallade\par}
+    \vspace{0.3cm}
+    {\large Technology Architect, Infosys\par}
+    \vspace{1.2cm}
+    {\large White Paper Draft\par}
+    \vfill
+    {\large \today\par}
+\end{titlepage}
+
+\input{preface}
+
+\tableofcontents
+\newpage
+
+\input{frontmatter/abstract}
+\input{frontmatter/exec_summary}
+\input{frontmatter/key_takeaways}
+\input{frontmatter/nomenclature}
+
+\newpage
+
+\input{sections/section01_introduction}
+\input{sections/section02_background_related_work}
+\input{sections/section03_problem_statement}
+\input{sections/section04_agent_registry_architecture}
+\input{sections/section05_metadata_model}
+\input{sections/section06_routing_decision_model}
+\input{sections/section07_rag_vs_agent_registry}
+\input{sections/section08_governance_lifecycle}
+\input{sections/section09_security_threat_model}
+\input{sections/section10_trust_scoring}
+\input{sections/section11_cicd_and_policy_as_code}
+\input{sections/section12_evaluation}
+\input{sections/section13_insurance_case_study}
+\input{sections/section14_future_work}
+\input{sections/section15_conclusion}
+
+\input{acknowledgements}
+
+\appendix
+\input{appendices/appendixA_agent_metadata_schema}
+\input{appendices/appendixB_threat_matrix}
+\input{appendices/appendixC_policy_examples}
+\input{appendices/appendixD_evaluation_assumptions}
+
+\bibliographystyle{plain}
+\bibliography{references}
+
+\end{document}

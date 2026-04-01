@@ -1,0 +1,17 @@
+\section{Routing Decision Model}
+
+Let a request be represented as:
+
+\begin{equation}
+R = (I, K, P, S)
+\end{equation}
+
+where $I$ denotes user intent, $K$ denotes required knowledge context, $P$ denotes policy constraints, and $S$ denotes execution sensitivity.
+
+The best executable agent is selected using:
+
+\begin{equation}
+A^* = \arg\max_{A_i \in \mathcal{A}} \left[ \alpha \cdot CapMatch(A_i, I) + \beta \cdot Trust(A_i) + \delta \cdot Avail(A_i) - \gamma \cdot Risk(A_i, P, S) \right]
+\end{equation}
+
+This model emphasizes that runtime selection depends not only on semantic similarity, but also on trust, availability, and governance suitability.

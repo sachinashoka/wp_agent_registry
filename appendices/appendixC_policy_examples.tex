@@ -1,0 +1,19 @@
+\section{Policy Examples}
+
+A simplified policy-as-code example is shown below.
+
+\begin{verbatim}
+policy:
+  allowed_calls:
+    - retriever_agent
+    - validator_agent
+  denied_calls:
+    - finance_agent
+  required_guardrails:
+    - pii_redaction
+    - prompt_injection_filter
+  approval_required_for:
+    - production
+\end{verbatim}
+
+Such policies can be interpreted during registration, approval, or invocation time depending on the enterprise operating model.

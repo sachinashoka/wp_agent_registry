@@ -1,0 +1,12 @@
+\section{Threat Matrix}
+
+The threat matrix extends the main threat model with additional operational context.
+
+\begin{itemize}
+    \item Prompt injection may alter downstream agent behavior through untrusted content propagation.
+    \item Agent spoofing may occur if registration identity is not strongly verified.
+    \item Data leakage may occur through over-broad context passing between agents.
+    \item Privilege escalation may occur when invocation boundaries are weakly enforced.
+\end{itemize}
+
+The registry reduces these risks by making policy and lifecycle state part of routing decisions.

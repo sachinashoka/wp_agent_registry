@@ -1,0 +1,15 @@
+\section{Evaluation}
+
+The proposed architecture can be evaluated against three routing strategies:
+
+\begin{enumerate}
+    \item Hardcoded routing
+    \item \rag-assisted routing over textual agent descriptions
+    \item Registry-based routing using capability, policy, trust, and availability
+\end{enumerate}
+
+Key metrics include discovery latency, routing accuracy, policy violation rate, successful task completion rate, and recovery after version changes.
+
+\input{tables/evaluation_results_table}
+
+The hypothesis is that registry-based routing improves maintainability, policy conformance, and operational efficiency while reducing brittle endpoint coupling.

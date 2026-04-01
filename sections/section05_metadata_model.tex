@@ -1,0 +1,22 @@
+\section{Agent Metadata Model}
+
+Each registered agent should expose structured metadata that enables discovery, governance, and interoperability. A representative model includes the following elements:
+
+\begin{itemize}
+    \item agent identifier
+    \item version
+    \item capability set
+    \item endpoint or runtime handle
+    \item input and output contracts
+    \item ownership and approval status
+    \item lifecycle state
+    \item trust score
+\end{itemize}
+
+A simplified formal representation can be expressed as:
+
+\begin{equation}
+a_i = (id, C_i, endpoint, policy, trust, version, status)
+\end{equation}
+
+where $C_i$ denotes the capability set exposed by agent $a_i$.

@@ -1,0 +1,40 @@
+\section{Agent Registry Architecture}
+
+The \agentregistry{} acts as the control plane for multi-agent ecosystems. It stores metadata about registered agents, their capabilities, endpoint information, supported interfaces, trust posture, lifecycle state, ownership, and policy constraints.
+
+\subsection{Logical Role}
+
+The registry does not replace runtime execution. Instead, it provides the authoritative metadata layer through which a coordinator or orchestration component can discover suitable agents.
+
+\subsection{Illustrative Architecture}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+    node distance=1.3cm and 1.5cm,
+    box/.style={draw, rounded corners, minimum width=2.6cm, minimum height=0.9cm, align=center},
+    line/.style={-Latex, thick}
+]
+
+\node[box] (ui) {Enterprise Channels};
+\node[box, below=of ui] (coord) {Coordinator / Orchestrator};
+\node[box, below left=1.8cm and 2.8cm of coord] (registry) {Agent Registry};
+\node[box, below=1.8cm of coord] (memory) {Memory Layer};
+\node[box, below right=1.8cm and 2.8cm of coord] (policy) {Policy Engine};
+
+\node[box, below=2cm of registry] (retriever) {Retriever Agent};
+\node[box, right=0.8cm of retriever] (validator) {Validator Agent};
+\node[box, right=0.8cm of validator] (fraud) {Fraud Agent};
+
+\draw[line] (ui) -- (coord);
+\draw[line] (coord) -- (registry);
+\draw[line] (coord) -- (memory);
+\draw[line] (coord) -- (policy);
+\draw[line] (coord) -- (retriever);
+\draw[line] (coord) -- (validator);
+\draw[line] (coord) -- (fraud);
+
+\end{tikzpicture}
+\caption{High-level enterprise architecture with Agent Registry as the control plane.}
+\label{fig:agent_registry_architecture}
+\end{figure}

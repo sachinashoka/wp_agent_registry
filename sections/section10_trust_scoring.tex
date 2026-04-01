@@ -1,0 +1,13 @@
+\section{Trust Scoring Model}
+
+A registry becomes more useful when it captures not only static metadata but also dynamic operational quality. A trust score can provide this signal.
+
+One possible formulation is:
+
+\begin{equation}
+Trust(a_i) = w_1 \cdot Reliability + w_2 \cdot Compliance + w_3 \cdot Performance
+\end{equation}
+
+Reliability may capture success rate and error frequency. Compliance may represent policy adherence and evaluation results. Performance may capture latency and operational stability.
+
+Trust scoring should not be viewed as a single absolute truth. Instead, it should function as a governance-aware operational heuristic that informs selection decisions.

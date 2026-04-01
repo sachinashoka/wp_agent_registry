@@ -1,0 +1,9 @@
+\section{Security and Threat Model}
+
+Multi-agent systems expand the attack surface of enterprise AI. Security must therefore be treated as a first-class architectural concern.
+
+Key threat categories include prompt injection propagation, unauthorized agent registration, agent spoofing, privilege escalation, and cross-agent data leakage. The \agentregistry{} helps reduce these risks by centralizing metadata validation, policy checks, lifecycle state, and invocation constraints.
+
+\input{tables/threat_model_table}
+
+A practical security model should combine identity verification, policy enforcement, runtime observability, and post-deployment trust reassessment.

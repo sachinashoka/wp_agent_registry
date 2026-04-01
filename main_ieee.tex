@@ -1,0 +1,56 @@
+\documentclass[conference]{IEEEtran}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\usepackage{hyperref}
+\usetikzlibrary{arrows.meta, positioning, shapes.geometric, fit, calc}
+\pgfplotsset{compat=1.18}
+
+\input{macros/commands}
+\input{macros/acronyms}
+
+\title{Agent Registry: A Control Plane for Secure, Scalable, and Governed Multi-Agent Systems in Enterprise AI}
+
+\author{
+\IEEEauthorblockN{Sachin Mallade}
+\IEEEauthorblockA{
+Technology Architect, Infosys\\
+Canada
+}
+}
+
+\begin{document}
+
+\maketitle
+
+\input{frontmatter/abstract}
+
+\input{sections/section01_introduction}
+\input{sections/section02_background_related_work}
+\input{sections/section03_problem_statement}
+\input{sections/section04_agent_registry_architecture}
+\input{sections/section05_metadata_model}
+\input{sections/section06_routing_decision_model}
+\input{sections/section07_rag_vs_agent_registry}
+\input{sections/section08_governance_lifecycle}
+\input{sections/section09_security_threat_model}
+\input{sections/section10_trust_scoring}
+\input{sections/section11_cicd_and_policy_as_code}
+\input{sections/section12_evaluation}
+\input{sections/section13_insurance_case_study}
+\input{sections/section14_future_work}
+\input{sections/section15_conclusion}
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

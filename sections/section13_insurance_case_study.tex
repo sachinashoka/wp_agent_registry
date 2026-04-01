@@ -1,0 +1,7 @@
+\section{Insurance Case Study}
+
+Consider a claims workflow in which a coordinator receives the task: validate the claim, identify anomalies, and generate an explanation grounded in benefit or policy evidence.
+
+In this scenario, the coordinator first queries the \agentregistry{} to locate an approved validation agent and, when required, a fraud analysis agent. The registry ensures that the chosen agents satisfy capability, trust, and policy constraints. After selection, those agents may internally use \rag{} to retrieve business evidence such as claim history, policy clauses, or adjudication guidance.
+
+This division is important. The registry determines who should execute, while \rag{} determines what evidence should inform execution. Together, they support both governed orchestration and grounded reasoning.

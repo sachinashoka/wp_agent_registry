@@ -1,0 +1,36 @@
+\section{Governance-Driven Lifecycle}
+
+The registry should support governance across the full lifecycle of an agent, from onboarding through retirement.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+    node distance=1.2cm and 0.9cm,
+    stage/.style={draw, rounded corners, minimum width=2.2cm, minimum height=0.9cm, align=center},
+    arr/.style={-Latex, thick}
+]
+
+\node[stage] (dev) {Develop};
+\node[stage, right=of dev] (scan) {Scan};
+\node[stage, right=of scan] (approve) {Approve};
+\node[stage, right=of approve] (deploy) {Deploy};
+\node[stage, right=of deploy] (register) {Register};
+
+\node[stage, below=1.5cm of scan] (observe) {Observe};
+\node[stage, below=1.5cm of approve] (score) {Re-score Trust};
+\node[stage, below=1.5cm of deploy] (retire) {Suspend / Retire};
+
+\draw[arr] (dev) -- (scan);
+\draw[arr] (scan) -- (approve);
+\draw[arr] (approve) -- (deploy);
+\draw[arr] (deploy) -- (register);
+\draw[arr] (register) |- (observe);
+\draw[arr] (observe) -- (score);
+\draw[arr] (score) -- (retire);
+
+\end{tikzpicture}
+\caption{Governance-driven agent lifecycle.}
+\label{fig:lifecycle}
+\end{figure}
+
+This lifecycle is especially important in regulated enterprise settings where deployment alone is insufficient; ongoing observability and policy conformance are equally important.
